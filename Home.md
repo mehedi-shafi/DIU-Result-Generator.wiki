@@ -28,8 +28,23 @@ Good Luck
 
 ### Screenshots
 First page
+
+***
+
 ![Screenshot 1](https://github.com/mehedi-shafi/DIU-Result-Generator/blob/master/screenshots/Screenshot_145.png)
+
+***
+
 After giving input
+
+***
+
 ![Screenshot 2](https://github.com/mehedi-shafi/DIU-Result-Generator/blob/master/screenshots/Screenshot_146.png)
+
+***
+
 Result page
+
+***
+
 ![Screenshot 3](https://github.com/mehedi-shafi/DIU-Result-Generator/blob/master/screenshots/Screenshot_147.png)
