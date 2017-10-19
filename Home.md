@@ -1,4 +1,4 @@
-#Welcome to the DIU-Result-Generator wiki!
+# Welcome to the DIU-Result-Generator wiki!
 
 * [Introduction](#introduction)
 * [Getting Started](#getting-started)
