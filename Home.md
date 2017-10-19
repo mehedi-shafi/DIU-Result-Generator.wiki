@@ -1,7 +1,7 @@
 # Welcome to the DIU-Result-Generator wiki!
 
 * [Introduction](#introduction)
-* [Getting Started](#getting-started)
+* [Getting Started](#getting-started-cans-and-cannots)
 * [Installation](#installation)
 * [Problems](#problem)
 * [Screenshots](#screenshots)
@@ -30,6 +30,11 @@ Run
 Enjoy
 Here is a pre-built [APK](https://drive.google.com/open?id=0B7ZXsVJPERTYX2ZYREhGUHBYSEk) if you want to install to your android right away. 
 Good Luck
+
+### Problems
+* If the portal is down it is down.
+* For earlier admitted students you will have to wait for the parser to go until the current semester since it cannot auto detect when you ended.
+* Removed specific ranged result. 
 
 ### Screenshots
 First page
