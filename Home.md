@@ -3,7 +3,7 @@
 * [Introduction](#introduction)
 * [Getting Started](#getting-started-cans-and-cannots)
 * [Installation](#installation)
-* [Problems](#problem)
+* [Problems](#problems)
 * [Screenshots](#screenshots)
 
 ### Introduction
