@@ -9,21 +9,26 @@
 ### Introduction
 This is a result making web scrapping JAVA application to make a result sheet. Basically Daffodil International University which I study in does not provide a complete result sheet for each student in the website. They give semester wise result in HTML format. Which is why student often face difficulty counting the total CGPA or whatsoever. That is why I tried to build something like this.
 
-### Getting Started
+### Getting Started **Can**s and ~~**Cannot**s~~
 This is a very basic app implementation. It requires only prior knowledge of Web-Scrapping and a little of networking in Android basic.
-* You can see your result of a given duration
-* You can see your result for a single semester by making the duration to and after same
+* ~~You can see your result of a given duration~~
+* ~~You can see your result for a single semester by making the duration to and after same~~
+* You can view your whole result with it.
+* Results are break down into semesters and SGPA and CGPA is calculated in it.
 * Remember this app won't bring blocked result
 * This is improvised to take retake or improved result in concern.
+* The semester wise CGPA and the final CGPA in the last can be different depending on your retakes.
+* You can scroll inside every semester's course results. Tap on the courses list and scroll with another finger. (Two Handed operation) [best I could do. Will try to work on a automatic re-sizable listviews]
+
 
 ### Installation
 Clone or download the repositories.
 Import the project in Android Studio
 Sync Gradle and install whatever dependencies is missing.
-Check the [JARS](https://github.com/mehedi-shafi/DIU-Result-Generator/tree/master/app/libs) folder if you dont find any dependency jar not working. They are all included there.
+Check the [JARS](https://github.com/mehedi-shafi/DIU-Result-Generator/tree/master/app/libs) folder if you don't find any dependency jar not working. They are all included there.
 Run
 Enjoy
-Here is a pre-built [APK](https://github.com/mehedi-shafi/DIU-Result-Generator/blob/master/diu-app-generator.apk) if you want to install to your android right away. 
+Here is a pre-built [APK](https://drive.google.com/open?id=0B7ZXsVJPERTYX2ZYREhGUHBYSEk) if you want to install to your android right away. 
 Good Luck
 
 ### Screenshots
@@ -31,7 +36,7 @@ First page
 
 ***
 
-![Screenshot 1](https://github.com/mehedi-shafi/DIU-Result-Generator/blob/master/screenshots/Screenshot_145.png)
+![Screenshot 1](https://github.com/mehedi-shafi/DIU-Result-Generator/blob/master/screenshots/photo_2017-10-19_21-38-42.jpg)
 
 ***
 
@@ -47,4 +52,6 @@ Result page
 
 ***
 
-![Screenshot 3](https://github.com/mehedi-shafi/DIU-Result-Generator/blob/master/screenshots/Screenshot_147.png)
+![Screenshot 3](https://github.com/mehedi-shafi/DIU-Result-Generator/blob/master/screenshots/Screenshot_2017_10_19_17_07_57_958_shafi.png)
+
+*** this is a 
