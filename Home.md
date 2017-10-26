@@ -1,5 +1,7 @@
 # Welcome to the DIU-Result-Generator wiki!
 
+> The Project is dead. Head over to [death](#death) section to read details.
+
 * [Introduction](#introduction)
 * [Getting Started](#getting-started-cans-and-cannots)
 * [Installation](#installation)
@@ -59,4 +61,10 @@ Result page
 
 ![Screenshot 3](https://github.com/mehedi-shafi/DIU-Result-Generator/blob/master/screenshots/Screenshot_2017_10_19_17_07_57_958_shafi.png)
 
-*** this is a 
+*** 
+
+### Death
+When I made the project and launched it our portal used to use `https://studentportal.diu.edu.bd/result` which is now modified and built with more dynamic JS running website. at `http://studentportal.diu.edu.bd/#/result` and added a layer of Human Test by google called [Recaptcha](https://www.google.com/recaptcha/intro/android.html) . 
+And thus the normal post method wont work anymore to fetch data.
+And so the project is now dead. 
+Till death it has at least generated result-sheet for ~500 people. So I will leave it here. If you want to modify or do anything with this be my guest.
