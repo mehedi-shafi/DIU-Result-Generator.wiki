@@ -47,14 +47,6 @@ First page
 
 ***
 
-After giving input
-
-***
-
-![Screenshot 2](https://github.com/mehedi-shafi/DIU-Result-Generator/blob/master/screenshots/Screenshot_146.png)
-
-***
-
 Result page
 
 ***
