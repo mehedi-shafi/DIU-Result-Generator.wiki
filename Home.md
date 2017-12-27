@@ -56,6 +56,6 @@ Result page
 ### Death
 ~~When I made the project and launched it our portal used to use `https://studentportal.diu.edu.bd/result` which is now modified and built with more dynamic JS running website. at `http://studentportal.diu.edu.bd/#/result` and added a layer of Human Test by google called [Recaptcha](https://www.google.com/recaptcha/intro/android.html)~~
 ~~And thus the normal post method wont work anymore to fetch data.~~
-~~And so the project is now dead.Till death it has at least generated result-sheet for ~500 people. So I will leave it here. If you want to modify or do anything with this be my guest.~~
+~~And so the project is now dead.Till death it has at least generated result-sheet for 500 people. So I will leave it here. If you want to modify or do anything with this be my guest.~~
 
 It is back alive.
