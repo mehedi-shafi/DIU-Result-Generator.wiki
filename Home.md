@@ -1,7 +1,5 @@
 # Welcome to the DIU-Result-Generator wiki!
 
-> The Project is dead. Head over to [death](#death) section to read details.
-
 * [Introduction](#introduction)
 * [Getting Started](#getting-started-cans-and-cannots)
 * [Installation](#installation)
@@ -30,7 +28,7 @@ Sync Gradle and install whatever dependencies is missing.
 Check the [JARS](https://github.com/mehedi-shafi/DIU-Result-Generator/tree/master/app/libs) folder if you don't find any dependency jar not working. They are all included there.
 Run
 Enjoy
-Here is a pre-built [APK](https://drive.google.com/open?id=0B7ZXsVJPERTYX2ZYREhGUHBYSEk) if you want to install to your android right away. 
+Here is a pre-built [APK](https://goo.gl/EAhpxy) if you want to install to your android right away. 
 Good Luck
 
 ### Problems
@@ -56,7 +54,9 @@ Result page
 *** 
 
 ### Death
-When I made the project and launched it our portal used to use `https://studentportal.diu.edu.bd/result` which is now modified and built with more dynamic JS running website. at `http://studentportal.diu.edu.bd/#/result` and added a layer of Human Test by google called [Recaptcha](https://www.google.com/recaptcha/intro/android.html) . 
+~~ When I made the project and launched it our portal used to use `https://studentportal.diu.edu.bd/result` which is now modified and built with more dynamic JS running website. at `http://studentportal.diu.edu.bd/#/result` and added a layer of Human Test by google called [Recaptcha](https://www.google.com/recaptcha/intro/android.html) . 
 And thus the normal post method wont work anymore to fetch data.
 And so the project is now dead. 
-Till death it has at least generated result-sheet for ~500 people. So I will leave it here. If you want to modify or do anything with this be my guest.
+Till death it has at least generated result-sheet for ~500 people. So I will leave it here. If you want to modify or do anything with this be my guest. ~~
+
+It is back alive.
