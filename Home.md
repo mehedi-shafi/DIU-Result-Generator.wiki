@@ -35,6 +35,8 @@ Good Luck
 * If the portal is down it is down.
 * For earlier admitted students you will have to wait for the parser to go until the current semester since it cannot auto detect when you ended.
 * Removed specific ranged result. 
+* I do not have access to database. So I cannot guarantee it will provide all data.
+* After Summer 2017 ![VUS](https://www.youtube.com/watch?v=hxqW1Eq0iP4) no longer has access to show data. so the app will not work after that. 
 
 ### Screenshots
 First page
@@ -57,5 +59,8 @@ Result page
 ~~When I made the project and launched it our portal used to use `https://studentportal.diu.edu.bd/result` which is now modified and built with more dynamic JS running website. at `http://studentportal.diu.edu.bd/#/result` and added a layer of Human Test by google called [Recaptcha](https://www.google.com/recaptcha/intro/android.html)~~
 ~~And thus the normal post method wont work anymore to fetch data.~~
 ~~And so the project is now dead.Till death it has at least generated result-sheet for 500 people. So I will leave it here. If you want to modify or do anything with this be my guest.~~
+
+Dead again.. 
+After Summer 2017 ![VUS](https://www.youtube.com/watch?v=hxqW1Eq0iP4) no longer has access to show data. so the app will not work after that. 
 
 It is back alive.
