@@ -20,7 +20,8 @@ This is a very basic app implementation. It requires only prior knowledge of Web
 * The semester wise CGPA and the final CGPA in the last can be different depending on your retakes.
 * You can scroll inside every semester's course results. Tap on the courses list and scroll with another finger. (Two Handed operation) [best I could do. Will try to work on a automatic re-sizable listviews]
 
-### > It cannot bring result prior to result published in server or WEBSITE since I don't have admin access to DIU Database. Get to understand that.
+### STOP-ASKING
+ > It cannot bring result prior to result published in server or WEBSITE since I don't have admin access to DIU Database. Get to understand that.
 
 
 ### Installation
