@@ -66,4 +66,5 @@ Result page
 ~~Dead again.. 
 After Summer 2017 ![VUS](https://www.youtube.com/watch?v=hxqW1Eq0iP4) no longer has access to show data. so the app will not work after that. ~~
 
-It is back alive.
+~~It is back alive.~~
+Its dead. Dead again. And most likely will remain dead since vus is now taken down permanently.
